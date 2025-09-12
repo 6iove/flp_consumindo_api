@@ -49,10 +49,10 @@ barras: 10 emails mais comentados
 
 df["email"].value_counts().head(10).plot(kind="bar")
 
-plt.title("10 E-mails that most commented")
+plt.title("10 E-mails that are most commented")
 plt.xlabel("E-mail")
 plt.ylabel("Number of comments")
-# gira os rótulos para caberem e ajuda layout
+# gira os rótulos para caberem e ajusta layout
 plt.xticks(rotation=45, ha="right")
 plt.tight_layout()
 
