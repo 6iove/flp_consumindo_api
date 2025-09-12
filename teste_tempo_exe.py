@@ -1,5 +1,6 @@
 import time
 from salvar_em_csv import save_csv
+import json
 
 '''
 calcula tempo de execução da criação do arquivo 'data.csv'
@@ -15,3 +16,8 @@ end = time.perf_counter()
 total_time = round(end - begin, 4)
 
 print(f"Execution time: {total_time} seconds")
+
+# cria arquivo json
+with open("tempo_execucao.json", "w") as f: 
+    # serializa o dict, ou converte os dados de forma que possam ser armazenados, em json
+    json.dump({"execution_time": total_time}, f)
